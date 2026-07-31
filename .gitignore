@@ -1,0 +1,15 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Local mind map exports
+*.mindflow
+
+# Local validation artifacts
+*-final.png
+export-check.*
+brace-final.png
+clear-dialog.png
+reference.png
